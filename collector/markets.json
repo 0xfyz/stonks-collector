@@ -1,0 +1,66 @@
+{
+  "EU": {
+    "host": "eu.api.blizzard.com",
+    "namespace": "dynamic-forever-eu",
+    "ruleset": 2,
+    "markets": {
+      "EU-PvP-Alliance": {"house": 110, "verified": false},
+      "EU-PvP-Horde": {"house": 113, "verified": false},
+      "EU-PvP-Neutral": {"house": 116, "verified": false},
+      "EU-Normal-Alliance": {"house": 111, "verified": true},
+      "EU-Normal-Horde": {"house": 114, "verified": false},
+      "EU-Normal-Neutral": {"house": 117, "verified": false},
+      "EU-RP-Alliance": {"house": 119, "verified": false},
+      "EU-RP-Horde": {"house": 120, "verified": false},
+      "EU-RP-Neutral": {"house": 121, "verified": false},
+      "EU-RPPvP-Alliance": {"house": 123, "verified": false},
+      "EU-RPPvP-Horde": {"house": 124, "verified": false},
+      "EU-RPPvP-Neutral": {"house": 125, "verified": false}
+    }
+  },
+  "US": {
+    "host": "us.api.blizzard.com",
+    "namespace": "dynamic-forever-us",
+    "ruleset": 2,
+    "markets": {
+      "US-PvP-Alliance": {"house": 110, "verified": false},
+      "US-PvP-Horde": {"house": 113, "verified": false},
+      "US-PvP-Neutral": {"house": 116, "verified": false},
+      "US-Normal-Alliance": {"house": 111, "verified": false},
+      "US-Normal-Horde": {"house": 114, "verified": false},
+      "US-Normal-Neutral": {"house": 117, "verified": false},
+      "US-RP-Alliance": {"house": 119, "verified": false},
+      "US-RP-Horde": {"house": 120, "verified": false},
+      "US-RP-Neutral": {"house": 121, "verified": false},
+      "US-RPPvP-Alliance": {"house": 123, "verified": false},
+      "US-RPPvP-Horde": {"house": 124, "verified": false},
+      "US-RPPvP-Neutral": {"house": 125, "verified": false}
+    }
+  },
+  "KR": {
+    "host": "kr.api.blizzard.com",
+    "namespace": "dynamic-forever-kr",
+    "ruleset": 2,
+    "markets": {
+      "KR-PvP-Alliance": {"house": 110, "verified": false},
+      "KR-PvP-Horde": {"house": 113, "verified": false},
+      "KR-PvP-Neutral": {"house": 116, "verified": false},
+      "KR-Normal-Alliance": {"house": 111, "verified": false},
+      "KR-Normal-Horde": {"house": 114, "verified": false},
+      "KR-Normal-Neutral": {"house": 117, "verified": false}
+    }
+  },
+  "TW": {
+    "host": "tw.api.blizzard.com",
+    "namespace": "dynamic-forever-tw",
+    "ruleset": 2,
+    "markets": {
+      "TW-PvP-Alliance": {"house": 110, "verified": false},
+      "TW-PvP-Horde": {"house": 113, "verified": false},
+      "TW-PvP-Neutral": {"house": 116, "verified": false},
+      "TW-Normal-Alliance": {"house": 111, "verified": false},
+      "TW-Normal-Horde": {"house": 114, "verified": false},
+      "TW-Normal-Neutral": {"house": 117, "verified": false}
+    }
+  }
+}
